@@ -8,7 +8,7 @@ final class Render {
   $n=$q['n'];$g=$q['m'];$mg=max(0,min(10,(int)($o['margin']??4)));$sz=max(100,min(2000,(int)($o['size']??400)));$t=$n+2*$mg;
   $fg=self::col($o['fg']??null,'#000000');$bg=self::col($o['bg']??null,'#ffffff');$ec=self::col($o['eye']??null,$fg);
   $fill=empty($o['grad'])?$fg:'url(#g)';$shape=$o['shape']??'square';$es=$o['eyeShape']??'square';
-  $frame=in_array($o['frame']??'',['square','rounded'],true)?$o['frame']:'';$cap=trim(substr((string)($o['caption']??''),0,40));
+  $frame=in_array($o['frame']??'',['square','rounded'],true)?$o['frame']:'';$cap=trim(mb_substr((string)($o['caption']??''),0,40));
   $off=$frame?1:0;$W=$t+2*$off;$H=$W+($cap!==''?3.5:0);
   $s="<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 $W $H\" width=\"$sz\" height=\"".(int)round($sz*$H/$W)."\">";
   if(!empty($o['grad']))$s.='<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'.$fg.'"/><stop offset="1" stop-color="'.self::col($o['fg2']??null,'#0b3d91').'"/></linearGradient></defs>';
