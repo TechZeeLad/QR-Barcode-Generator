@@ -1,6 +1,6 @@
 # QR & Barcode Generator
 
-Part of the [TechZeeLand](https://github.com/TechZeeLand) family (Fonts, Icons, QR Codes, Assignment Cover Generator). Live at <https://qrcode.rayaz.org>.
+Part of the [TechZeeLad](https://github.com/TechZeeLad) family (Fonts, Icons, QR Codes, Assignment Cover Generator). Live at <https://qrcode.rayaz.org>.
 
 A free, open-source, self-hosted **QR code and barcode generator**. Plain PHP, no framework, no database, no tracking. Codes are *static*: they encode your content directly, nothing is redirected through a server and nothing is stored.
 
@@ -13,7 +13,7 @@ A free, open-source, self-hosted **QR code and barcode generator**. Plain PHP, n
 - **Public API:** `/api/qr.svg?data=...`, `/api/barcode.svg?type=...`, `/api/generate` (see `/docs`, downloadable as Markdown)
 - **Admin portal** (`/admin`): dashboard with traffic and feature usage, generator defaults and limits, site and domain settings, header/footer/social link editor, editable policy pages, appearance (accent colour, logo, announcement, custom CSS), SEO, ads.txt and custom code, security (CORS, CSP hosts, maintenance mode), system health, ecosystem status, audit log, backup/restore, settings import/export
 - **Private:** no visitor cookies, no analytics, anonymous aggregate counters only; strict Content-Security-Policy
-- Uses the TechZeeLand **Icons** (`icons.<domain>/zi.css`) and **Fonts** (`fonts.<domain>/css2?family=Alata`) services
+- Uses the TechZeeLad **Icons** (`icons.<domain>/zi.css`) and **Fonts** (`fonts.<domain>/css2?family=Alata`) services
 
 ## Run it
 ```bash
@@ -23,7 +23,7 @@ docker compose up -d --build      # http://localhost:1026/admin  (password is pr
 Without Docker (PHP 8.1+ with `zip`): `php -S localhost:8080 -t public public/index.php`
 
 ## Changing the domain
-Everything derives from one value. Set `TZL_ROOT_DOMAIN=techzeeland.com` (or Admin > Site & domains > Root domain). The subdomains stay: `fonts.`, `icons.`, `qrcode.`, `assignmentcovergenerator.`. Also set `TZL_BASE_URL` (or the Public URL in Admin) to this service's own address.
+Everything derives from one value. Set `TZL_ROOT_DOMAIN=techzeelad.com` (or Admin > Site & domains > Root domain). The subdomains stay: `fonts.`, `icons.`, `qrcode.`, `assignmentcovergenerator.`. Also set `TZL_BASE_URL` (or the Public URL in Admin) to this service's own address.
 
 ## Layout
 ```

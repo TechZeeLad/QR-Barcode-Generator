@@ -17,7 +17,7 @@ Kit::boot([
     'short'       => 'QR Generator',
     'tagline'     => 'Free, open-source QR codes and barcodes. Static codes, no tracking, nothing stored.',
     'description' => 'Free, open-source QR code and barcode generator. Customize colours, shapes and logos, then download SVG or PNG. No tracking, nothing stored.',
-    'github'      => 'https://github.com/TechZeeLand/QR-Barcode-Generator',
+    'github'      => 'https://github.com/TechZeeLad/QR-Barcode-Generator',
     'css'         => ['assets/css/app.css'],
     'nav'         => [['Generator', '/', 'qr-code'], ['API & docs', '/docs', 'book-open'], ['About', '/about', 'info']],
     'footer_extra' => [['API & docs', '/docs']],

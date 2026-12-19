@@ -9,11 +9,11 @@ namespace Tzl;
 final class Site
 {
     public const SOCIAL_DEFAULT = [
-        ['icon' => 'youtube',   'label' => 'YouTube',   'url' => 'https://www.youtube.com/@TechZeeLand'],
-        ['icon' => 'facebook',  'label' => 'Facebook',  'url' => 'https://www.facebook.com/TechZeeLand'],
-        ['icon' => 'instagram', 'label' => 'Instagram', 'url' => 'https://www.instagram.com/TechZeeLand'],
-        ['icon' => 'tiktok',    'label' => 'TikTok',    'url' => 'https://www.tiktok.com/@TechZeeLand'],
-        ['icon' => 'github',    'label' => 'GitHub',    'url' => 'https://github.com/TechZeeLand'],
+        ['icon' => 'youtube',   'label' => 'YouTube',   'url' => 'https://www.youtube.com/@TechZeeLad'],
+        ['icon' => 'facebook',  'label' => 'Facebook',  'url' => 'https://www.facebook.com/TechZeeLad'],
+        ['icon' => 'instagram', 'label' => 'Instagram', 'url' => 'https://www.instagram.com/TechZeeLad'],
+        ['icon' => 'tiktok',    'label' => 'TikTok',    'url' => 'https://www.tiktok.com/@TechZeeLad'],
+        ['icon' => 'github',    'label' => 'GitHub',    'url' => 'https://github.com/TechZeeLad'],
         ['icon' => 'pathaopay', 'label' => 'Support',   'url' => 'https://pathaopay.me/@azlanaziz'],
     ];
 
@@ -33,8 +33,8 @@ final class Site
         'github_url'      => '',
         'github_label'    => 'Source on GitHub',
         'show_github'     => true,
-        'owner_name'      => 'TechZeeLand',
-        'owner_url'       => 'https://github.com/TechZeeLand',
+        'owner_name'      => 'TechZeeLad',
+        'owner_url'       => 'https://github.com/TechZeeLad',
         'license_name'    => 'AGPL-3.0',
         'license_url'     => 'https://www.gnu.org/licenses/agpl-3.0.html',
         // look
@@ -48,7 +48,7 @@ final class Site
         'footer_columns'  => null,
         'social_links'    => null,
         'show_services'   => true,
-        'services_title'  => 'More from TechZeeLand',
+        'services_title'  => 'More from TechZeeLad',
         'footer_text'     => '',
         // announcement bar
         'announcement_on'   => false,
@@ -79,7 +79,7 @@ final class Site
     public static function defaults(): array
     {
         $d = self::BASE_DEFAULTS;
-        $d['site_name']   = (string)Kit::cfg('name', 'TechZeeLand');
+        $d['site_name']   = (string)Kit::cfg('name', 'TechZeeLad');
         $d['short_name']  = (string)Kit::cfg('short', $d['site_name']);
         $d['tagline']     = (string)Kit::cfg('tagline', '');
         $d['description'] = (string)Kit::cfg('description', '');

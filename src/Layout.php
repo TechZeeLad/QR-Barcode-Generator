@@ -21,16 +21,16 @@ final class Layout {
 <a class="skip-link" href="#main-content">Skip to content</a>
 <header class="topbar"><div class="topbar-inner"><div class="site-title"><a class="brand-link" href="/index.php"><img class="brand-logo" src="/assets/img/logo.svg" alt="" width="26" height="26"><span>
 H;
-  echo self::SITE.'</span></a></div><div class="topbar-actions"><a class="gh-link" href="https://github.com/TechZeeLand/QR-Barcode-Generator" target="_blank" rel="noopener">'.self::icon('github').'<span>Source on GitHub</span></a>';
+  echo self::SITE.'</span></a></div><div class="topbar-actions"><a class="gh-link" href="https://github.com/TechZeeLad/QR-Barcode-Generator" target="_blank" rel="noopener">'.self::icon('github').'<span>Source on GitHub</span></a>';
   echo '<button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode" title="Switch theme">'.self::icon('sun').self::icon('moon').'</button></div></div></header>'; }
  public static function foot():void{
-  $soc=['youtube'=>['YouTube','https://www.youtube.com/@TechZeeLand'],'facebook'=>['Facebook','https://www.facebook.com/TechZeeLand'],'instagram'=>['Instagram','https://www.instagram.com/TechZeeLand'],'tiktok'=>['TikTok','https://www.tiktok.com/@TechZeeLand'],'github'=>['GitHub','https://github.com/TechZeeLand']];
+  $soc=['youtube'=>['YouTube','https://www.youtube.com/@TechZeeLad'],'facebook'=>['Facebook','https://www.facebook.com/TechZeeLad'],'instagram'=>['Instagram','https://www.instagram.com/TechZeeLad'],'tiktok'=>['TikTok','https://www.tiktok.com/@TechZeeLad'],'github'=>['GitHub','https://github.com/TechZeeLad']];
   echo '<footer class="site-footer"><div class="footer-inner"><div class="footer-cols"><nav class="footer-col" aria-label="Site pages"><h3>Pages</h3><ul class="footer-links">';
   foreach(['/index.php'=>'Home','/about.php'=>'About','/contact.php'=>'Contact','/privacy-policy.php'=>'Privacy Policy','/terms-and-conditions.php'=>'Terms &amp; Conditions','/cookie-policy.php'=>'Cookie Policy'] as $u=>$l)echo "<li><a href=\"$u\">$l</a></li>";
   echo '</ul></nav><nav class="footer-col" aria-label="Social links"><h3>Connect</h3><ul class="social-links">';
   foreach($soc as $k=>[$l,$u])echo "<li><a href=\"$u\" target=\"_blank\" rel=\"noopener\">".self::icon($k)." $l</a></li>";
   echo '<li><a href="https://pathaopay.me/@azlanaziz" target="_blank" rel="noopener"><span class="icon-box" aria-hidden="true"><span class="pathaopay-icon"></span></span> Support</a></li></ul></nav></div>';
-  echo '<div class="footer-bottom"><p>&copy; '.date('Y').' TechZeeLand. '.self::SITE.' is free &amp; open source under the <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener">AGPL-3.0</a> license.</p><p><a href="https://github.com/TechZeeLand" target="_blank" rel="noopener">Made by TechZeeLand</a></p></div></div></footer>';
+  echo '<div class="footer-bottom"><p>&copy; '.date('Y').' TechZeeLad. '.self::SITE.' is free &amp; open source under the <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener">AGPL-3.0</a> license.</p><p><a href="https://github.com/TechZeeLad" target="_blank" rel="noopener">Made by TechZeeLad</a></p></div></div></footer>';
   echo '<script src="/assets/js/theme.js"></script></body></html>'; }
  public static function page(string $title,string $desc,string $h1,string $lede,string $html):void{
   self::head("$title — ".self::SITE,$desc);

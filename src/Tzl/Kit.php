@@ -4,7 +4,7 @@ namespace Tzl;
 
 /**
  * TZL Kit core: paths, env, URLs, service registry, security headers, small helpers.
- * Identical in every TechZeeLand PHP service. Project specifics are passed to Kit::boot().
+ * Identical in every TechZeeLad PHP service. Project specifics are passed to Kit::boot().
  */
 final class Kit
 {
